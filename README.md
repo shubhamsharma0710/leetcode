@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/shubhamsharma0710/leetcode/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/shubhamsharma0710/leetcode/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/shubhamsharma0710/leetcode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/shubhamsharma0710/leetcode/tree/master/0204-count-primes) |
 | [0219-contains-duplicate-ii](https://github.com/shubhamsharma0710/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/shubhamsharma0710/leetcode/tree/master/0228-summary-ranges) |
 | [0238-product-of-array-except-self](https://github.com/shubhamsharma0710/leetcode/tree/master/0238-product-of-array-except-self) |
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/shubhamsharma0710/leetcode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/shubhamsharma0710/leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/shubhamsharma0710/leetcode/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/shubhamsharma0710/leetcode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/shubhamsharma0710/leetcode/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shubhamsharma0710/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shubhamsharma0710/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -479,6 +481,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/shubhamsharma0710/leetcode/tree/master/0204-count-primes) |
 | [0845-longest-mountain-in-array](https://github.com/shubhamsharma0710/leetcode/tree/master/0845-longest-mountain-in-array) |
 | [1291-sequential-digits](https://github.com/shubhamsharma0710/leetcode/tree/master/1291-sequential-digits) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/shubhamsharma0710/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -663,6 +666,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/shubhamsharma0710/leetcode/tree/master/0204-count-primes) |
 | [1201-ugly-number-iii](https://github.com/shubhamsharma0710/leetcode/tree/master/1201-ugly-number-iii) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/shubhamsharma0710/leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/shubhamsharma0710/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -756,4 +760,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/shubhamsharma0710/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/shubhamsharma0710/leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/shubhamsharma0710/leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/shubhamsharma0710/leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
